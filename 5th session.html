@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html> 
+    <head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width , initial-scale=1.0">
+    <title> Session 5 of HTML and CSS </title>
+<!--
+    <!--
+ Our task for today is to create a div and let it move then stop by each corner
+     (top right corner - bottom right corner - bottom left corner -top left corner) respectively
+    --> 
+   
+<style>
+    
+    #third{
+        height: 100px;
+        width: 100px;
+        background-color: rgb(138, 44, 21);
+        position: absolute;
+        animation:move 3s ease-in 1s 2 alternate both;}
+
+        @keyframes move{ 
+            0%{
+                top:0;
+                left:0;
+                background-color: aquamarine;
+            }
+            25%{
+                top: calc(100vh - 100px);
+                left:0;
+                background-color: black;
+            }
+            50%{
+                top: calc(100vh - 100px);
+                left: calc(100vw - 100px);
+                background-color: blue;
+            }
+            75%{
+                top:0;
+                left:  calc(100vw - 100px);
+                background-color: blueviolet;
+            }
+            100%{
+                top:0;
+                left:0;
+            }
+
+
+        }
+</style>
+</head>
+<body>
+<div id="third"> </div>
+</body>
+</html>
